@@ -1,0 +1,30 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+table {
+    background-color: lightgray;
+    margin: auto;
+}
+
+.rounded-image {
+  border-radius: 15px; 
+  border: 2px solid #ccc; 
+  width: 25%;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.rounded-image:hover {
+      transform: scale(1.1)
+}
+
+footer {
+    background-color: aliceblue;
+    text-align: auto;
+    border: 2px solid black;
+    font-size: small;
+}
